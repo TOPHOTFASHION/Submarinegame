@@ -7,6 +7,7 @@ local RunService = game:GetService("RunService")
 
 local NAMES = {
 	"ToggleFlashlight", -- client -> server: player pressed the flashlight key/button
+	"AimFlashlight", -- client -> server: (lookDirection: Vector3) where the camera points
 	"ScreenFade", -- server -> client: ("out" | "in", optionalText)
 	"Notify", -- server -> client: (text)
 	"CameraShake", -- server -> client: (intensity, duration)
