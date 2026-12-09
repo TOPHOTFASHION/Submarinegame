@@ -1,0 +1,14 @@
+# Studio place files (Rojo owns the code; keep places out of git unless you mean to)
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Rojo build output
+/build/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
