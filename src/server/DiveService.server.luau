@@ -73,7 +73,8 @@ local function playersIn(location: string): { Player }
 	return list
 end
 
-local function travel(toState: string, message: string)
+local function travel(toState: string, message: string, direction: string)
+	sub:SetAttribute("TravelDirection", direction)
 	setSubState(PlayerState.SubState.Travelling)
 	local crew = playersIn(PlayerState.Location.Sub)
 	for _, player in crew do
@@ -90,7 +91,7 @@ consolePrompt.Triggered:Connect(function(player: Player)
 	end
 	local state = getSubState()
 	if state == PlayerState.SubState.Idle then
-		travel(PlayerState.SubState.Docked, "Diving...")
+		travel(PlayerState.SubState.Docked, "Diving...", PlayerState.TravelDirection.Down)
 		for _, p in playersIn(PlayerState.Location.Sub) do
 			Notify:FireClient(p, "Docked at the lab. Use the airlock.")
 		end
@@ -99,7 +100,7 @@ consolePrompt.Triggered:Connect(function(player: Player)
 			Notify:FireClient(player, "Someone is still in the lab!")
 			return
 		end
-		travel(PlayerState.SubState.Idle, "Surfacing...")
+		travel(PlayerState.SubState.Idle, "Surfacing...", PlayerState.TravelDirection.Up)
 	end
 end)
 
