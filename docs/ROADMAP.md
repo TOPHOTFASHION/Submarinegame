@@ -16,6 +16,8 @@ Build in this order. Each step should end with something playable. Don't skip ah
 - [x] Oxygen: drains in the lab, refills in the sub, death at 0, HUD bar
 - [x] Flashlight: F / R1 / mobile button, visible to other players
 - [x] Underwater lighting in the lab (fog, dark, blue tint)
+- [x] Base look: portholes, pipes, lab props, kelp, flickering lamps, floating particles, bloom
+- [x] Sound: dive/surface rumble, splash, docking clunk, lab drone + random creaks/groans/bubbles (built-in placeholder sounds in `Config.Audio`)
 - [ ] Test it in Studio, then tune numbers in `Config.luau`
 - [x] Point the flashlight where the camera looks (`FlashlightAim.client.luau`)
 
@@ -51,6 +53,7 @@ Build in this order. Each step should end with something playable. Don't skip ah
 - [ ] Trading (confirmation, log, PolicyService check)
 
 ## Step 7: launch
+- [ ] Swap placeholder sounds in `Config.Audio` for proper Creator Store ones
 - [ ] Sound pass, lighting pass, icon, thumbnail
 - [ ] Soft-launch tagged **[BETA]**
 - [ ] Codes for milestones

@@ -59,6 +59,7 @@ end
 
 local map = Instance.new("Folder")
 map.Name = "Map"
+map:SetAttribute("Greybox", true) -- tells GreyboxDressing it may add props
 
 ---------------------------------------------------------------- SUB
 local subOrigin = Config.World.SubOrigin

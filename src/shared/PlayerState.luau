@@ -7,8 +7,14 @@
 --   FlashlightAim: Vector3 (world-space unit direction the flashlight points)
 -- Sub state is stored on workspace.Map.Sub:
 --   SubState: "Idle" | "Travelling" | "Docked"
+--   TravelDirection: "Down" | "Up" (which way the sub is going while Travelling)
 
 local PlayerState = {}
+
+PlayerState.TravelDirection = {
+	Down = "Down",
+	Up = "Up",
+}
 
 PlayerState.Location = {
 	Sub = "Sub",
